@@ -50,46 +50,46 @@ Each chart has its own vertical scale, so compare the shapes of the curves, not 
 
 The number of steps stays the same however large N gets. Example: reading `a[0]`.
 
-![O(1) growth chart](images/o-1.png)
+![O(1) growth chart](images/o-1.png?v=2)
 
 #### O(log N): Logarithmic
 
 Doubling N adds only one more step, so the curve is almost flat for large N. Example: binary search.
 
-![O(log N) growth chart](images/o-log-n.png)
+![O(log N) growth chart](images/o-log-n.png?v=2)
 
 #### O(N): Linear
 
 Doubling N doubles the steps, which gives a straight line. Example: finding the largest number.
 
-![O(N) growth chart](images/o-n.png)
+![O(N) growth chart](images/o-n.png?v=2)
 
 #### O(N log N): Linearithmic
 
 Slightly worse than linear: the line bends upward a little. Example: merge sort.
 
-![O(N log N) growth chart](images/o-n-log-n.png)
+![O(N log N) growth chart](images/o-n-log-n.png?v=2)
 
 #### O(N²): Quadratic
 
 Doubling N makes the steps 4 times larger. Example: comparing every pair.
 
-![O(N²) growth chart](images/o-n2.png)
+![O(N²) growth chart](images/o-n2.png?v=2)
 
 #### O(N³): Cubic
 
 Doubling N makes the steps 8 times larger. Example: standard matrix multiplication.
 
-![O(N³) growth chart](images/o-n3.png)
+![O(N³) growth chart](images/o-n3.png?v=2)
 
 #### O(Bᴺ), B > 1: Exponential
 
 Each extra element multiplies the steps by B. The chart uses B = 2 and stops at N = 20. Example: trying every subset.
 
-![O(Bᴺ), B > 1 growth chart](images/o-2n.png)
+![O(Bᴺ), B > 1 growth chart](images/o-2n.png?v=2)
 
 #### O(N!): Factorial
 
 Going from N - 1 to N multiplies the steps by N. The chart stops at N = 10. Example: trying every permutation.
 
-![O(N!) growth chart](images/o-n-factorial.png)
+![O(N!) growth chart](images/o-n-factorial.png?v=2)
