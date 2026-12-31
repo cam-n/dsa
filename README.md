@@ -1,3 +1,3 @@
 # DS&A
 
-Data structures and algorithms: notes and implementations.
+Data structures and algorithms.
