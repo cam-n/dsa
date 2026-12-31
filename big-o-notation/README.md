@@ -10,6 +10,9 @@ T(N) ≤ c · g(N)   for all N ≥ N₀
 
 **Example:** `T(N) = 3N + 5` is `O(N)`, because `3N + 5 ≤ 4N` for all `N ≥ 5` (choose `c = 4`, `N₀ = 5`).
 
+- `c` is a constant factor.
+- `N₀` is the starting point: the inequality must hold for every `N` from `N₀` onward. Smaller values of `N` do not matter.
+
 ### Simplification rules
 
 - **Drop constant factors:** `O(3N)` becomes `O(N)`
