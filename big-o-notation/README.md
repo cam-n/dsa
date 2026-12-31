@@ -17,6 +17,20 @@ T(N) ≤ c · g(N)   for all N ≥ N₀
 - **Sequential steps add:** `O(N) + O(N)` becomes `O(N)`
 - **Nested steps multiply:** `O(N)` nested inside `O(N)` becomes `O(N²)`
 
+### Is Big-O the worst case?
+
+Not exactly. The case (best, average, worst) says **which input** we look at. Big-O gives an **upper bound** on growth for that case.
+
+Example, linear search for `x` in N elements:
+
+| Case | When | Big-O |
+|---|---|---|
+| Best | `x` is first | O(1) |
+| Average | `x` is at a random position | O(N) |
+| Worst | `x` is last or missing | O(N) |
+
+When no case is stated, people usually mean the worst case.
+
 ### What is log N?
 
 `log₂ N` is the number of times you can halve N until you reach 1.
