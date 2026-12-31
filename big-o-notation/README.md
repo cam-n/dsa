@@ -31,16 +31,18 @@ Big-O does not need to state the base of the log, because changing the base only
 
 From fastest to slowest:
 
-| Big-O | Name | Steps when N = 100 | Example |
-|---|---|---|---|
-| O(1) | Constant | 1 | Read `a[0]` |
-| O(log N) | Logarithmic | about 7 | Binary search |
-| O(N) | Linear | 100 | Find the largest number |
-| O(N log N) | Linearithmic | about 664 | Merge sort |
-| O(N²) | Quadratic | 10,000 | Compare every pair |
-| O(N³) | Cubic | 1,000,000 | Standard matrix multiplication |
-| O(Bᴺ), B > 1 | Exponential | about 10³⁰ (B = 2) | Try every subset |
-| O(N!) | Factorial | about 10¹⁵⁸ | Try every permutation |
+| Big-O | Name | Rating | Steps when N = 100 | Example |
+|---|---|---|---|---|
+| O(1) | Constant | 🟢 Excellent | 1 | Read `a[0]` |
+| O(log N) | Logarithmic | 🟢 Excellent | about 7 | Binary search |
+| O(N) | Linear | 🔵 Good | 100 | Find the largest number |
+| O(N log N) | Linearithmic | 🔵 Good | about 664 | Merge sort |
+| O(N²) | Quadratic | 🟠 Slow | 10,000 | Compare every pair |
+| O(N³) | Cubic | 🟠 Slow | 1,000,000 | Standard matrix multiplication |
+| O(Bᴺ), B > 1 | Exponential | 🔴 Very slow | about 10³⁰ (B = 2) | Try every subset |
+| O(N!) | Factorial | 🔴 Very slow | about 10¹⁵⁸ | Try every permutation |
+
+Ratings are relative and apply to large N. For small N, even O(N²) can be fast enough.
 
 ### Charts
 
