@@ -32,3 +32,112 @@ Each structure is fast at some operations and slow at others. Which one to choos
 \* Amortized, meaning averaged over many operations: an occasional operation takes O(N) because memory has to be reallocated.
 
 \*\* Average case. The worst case is O(N), when many keys collide.
+
+
+### Examples in Python
+
+**Dynamic array**
+
+```python
+arr = [10, 20, 30]
+arr.append(40)          # add at the end: O(1)*
+print(arr[1])           # access by index: O(1) -> 20
+arr.insert(0, 5)        # add at the front: O(N)
+print(arr)              # [5, 10, 20, 30, 40]
+```
+
+**Linked list**
+
+```python
+class Node:
+    def __init__(self, value, next=None):
+        self.value = value
+        self.next = next
+
+head = Node(1, Node(2, Node(3)))        # 1 -> 2 -> 3
+head.next = Node(9, head.next)          # insert after the first node: O(1)
+
+node = head
+while node:                             # visit every node: O(N)
+    print(node.value)                   # 1, 9, 2, 3
+    node = node.next
+```
+
+**Stack**
+
+```python
+stack = []
+stack.append("A")       # push: O(1)*
+stack.append("B")
+print(stack.pop())      # last in, first out: O(1)* -> B
+```
+
+**Queue**
+
+```python
+from collections import deque
+
+queue = deque()
+queue.append("A")       # add at the back: O(1)
+queue.append("B")
+print(queue.popleft())  # first in, first out: O(1) -> A
+```
+
+**Hash table**
+
+```python
+ages = {"An": 25, "Binh": 30}
+ages["Chi"] = 28        # add: O(1)**
+print(ages["An"])       # look up by key: O(1)** -> 25
+print("Dung" in ages)   # check a key: O(1)** -> False
+```
+
+**Binary search tree**
+
+```python
+class TreeNode:
+    def __init__(self, value, left=None, right=None):
+        self.value = value
+        self.left = left
+        self.right = right
+
+#       8
+#      / \
+#     3   10
+root = TreeNode(8, TreeNode(3), TreeNode(10))
+
+def search(node, value):                # O(log N) if the tree is balanced
+    if node is None:
+        return False
+    if value == node.value:
+        return True
+    if value < node.value:
+        return search(node.left, value)     # smaller: go left
+    return search(node.right, value)        # larger: go right
+
+print(search(root, 10))                 # True
+```
+
+**Heap (min-heap)**
+
+```python
+import heapq
+
+heap = []
+heapq.heappush(heap, 5)     # add: O(log N)
+heapq.heappush(heap, 1)
+heapq.heappush(heap, 3)
+print(heap[0])              # peek at the smallest: O(1) -> 1
+print(heapq.heappop(heap))  # remove the smallest: O(log N) -> 1
+```
+
+**Graph**
+
+```python
+graph = {                   # A - B, A - C
+    "A": ["B", "C"],
+    "B": ["A"],
+    "C": ["A"],
+}
+print(graph["A"])           # neighbors of A -> ['B', 'C']
+```
